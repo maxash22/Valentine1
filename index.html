@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Valentine Invitation</title>
+    <style>
+        body {
+            background: linear-gradient(to right, #ff758c, #ff7eb3);
+            text-align: center;
+            font-family: Arial, sans-serif;
+            height: 100vh;
+            overflow: hidden;
+        }
+
+        h1 {
+            margin-top: 100px;
+            font-size: 40px;
+            color: white;
+        }
+
+        p {
+            font-size: 20px;
+            color: white;
+        }
+
+        button {
+            padding: 15px 30px;
+            font-size: 18px;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            margin: 20px;
+            transition: 0.3s;
+        }
+
+        #yesBtn {
+            background-color: #ff2e63;
+            color: white;
+        }
+
+        #yesBtn:hover {
+            background-color: #ff0055;
+        }
+
+        #noBtn {
+            background-color: #333;
+            color: white;
+            position: absolute;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Could You Be My Valentine? 💖</h1>
+    <p>From: <strong>Jann Joseph Ros</strong></p>
+
+    <button id="yesBtn" onclick="sendEmail()">YES 💕</button>
+    <button id="noBtn">NO 😢</button>
+
+    <script>
+        const noBtn = document.getElementById("noBtn");
+
+        noBtn.addEventListener("mouseover", function() {
+            const x = Math.random() * (window.innerWidth - 100);
+            const y = Math.random() * (window.innerHeight - 100);
+            noBtn.style.left = x + "px";
+            noBtn.style.top = y + "px";
+        });
+
+        function sendEmail() {
+            window.location.href = "mailto:jannjosephros@gmail.com?subject=I Said Yes! 💖&body=Hi Jann Joseph Ros,%0D%0A%0D%0AYes, I will be your Valentine! 💕";
+        }
+    </script>
+
+</body>
+</html>
